@@ -515,7 +515,7 @@ entrances_right = Array[float]([2.0])
 entrances_left = Array[float]([2.0])
 
 [node name="MapNode30" parent="Control/PauseScreen/Map" unique_id=706410157 instance=ExtResource("2_rd7dy")]
-modulate = Color(0.45490196, 0.37254903, 0.68235296, 1)
+modulate = Color(1, 0.45490196, 0.6156863, 1)
 layout_mode = 0
 offset_left = 158.0
 offset_top = 32.0

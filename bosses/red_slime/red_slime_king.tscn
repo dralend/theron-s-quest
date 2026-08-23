@@ -24,8 +24,8 @@
 [ext_resource type="Script" uid="uid://6elvigpr616e" path="res://general/scripts/attack_area.gd" id="22_lluae"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7cba3"]
-radius = 36.0
-height = 108.0
+radius = 32.0
+height = 102.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nu28u"]
 size = Vector2(87, 64)

@@ -23,7 +23,7 @@ fill_from = Vector2(0, 1)
 fill_to = Vector2(0, 0)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gu606"]
-size = Vector2(138, 336)
+size = Vector2(40, 336)
 
 [node name="Boss Room" type="Node2D" unique_id=812923865]
 
@@ -115,6 +115,7 @@ metadata/_custom_type_script = "uid://11wam0e7xdau"
 
 [node name="BossBsttleOrchestrator" type="Node" parent="." unique_id=1770875316 node_paths=PackedStringArray("boss", "trigger_area", "boss_tilemaps", "reward")]
 script = ExtResource("8_gu606")
+boss_name = "Red Slime King"
 boss = NodePath("red_slime_king")
 trigger_area = NodePath("Area2D")
 boss_tilemaps = [NodePath("BossTiles")]
@@ -132,7 +133,7 @@ set_on_ready = false
 metadata/_custom_type_script = "uid://cced2sotnp1k3"
 
 [node name="red_slime_king" parent="BossBsttleOrchestrator" unique_id=1628672036 instance=ExtResource("8_uwts4")]
-position = Vector2(328, 248)
+position = Vector2(576, 256)
 
 [node name="Area2D" type="Area2D" parent="BossBsttleOrchestrator" unique_id=2101101818]
 position = Vector2(264, 192)
@@ -140,7 +141,7 @@ collision_layer = 0
 collision_mask = 16
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossBsttleOrchestrator/Area2D" unique_id=1223255957]
-position = Vector2(-59, -88)
+position = Vector2(-44, -88)
 shape = SubResource("RectangleShape2D_gu606")
 
 [node name="BossTiles" type="TileMapLayer" parent="BossBsttleOrchestrator" unique_id=1559361881]

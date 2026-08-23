@@ -25,7 +25,6 @@ signal damage_taken
 @export var test_all_abilities : bool = false
 #endregion
 
-
 #region /// State Machine Variables
 var states : Array[ PlayerState ]
 var current_state : PlayerState :
@@ -66,7 +65,6 @@ var gravity_mulitplier : float = 1.0
 #endregion
 
 
-
 func _ready() -> void:
 	if get_tree().get_first_node_in_group("Player") != self:
 		self.queue_free()
@@ -84,7 +82,6 @@ func _ready() -> void:
 			morph_roll = true
 			ground_slam = true
 	pass
-
 
 
 func _unhandled_input( event: InputEvent ) -> void:
@@ -117,12 +114,10 @@ func _unhandled_input( event: InputEvent ) -> void:
 	pass
 
 
-
 func _process( _delta: float ) -> void:
 	update_direction()
 	change_state( current_state.process( _delta ) )
 	pass
-
 
 
 func _physics_process( _delta: float ) -> void:
@@ -131,7 +126,6 @@ func _physics_process( _delta: float ) -> void:
 	move_and_slide()
 	change_state( current_state.physics_process( _delta ) )
 	pass
-
 
 
 func initialize_states() -> void:
@@ -155,7 +149,6 @@ func initialize_states() -> void:
 	pass
 
 
-
 func change_state( new_state : PlayerState ) -> void:
 	if new_state == null:
 		return
@@ -170,7 +163,6 @@ func change_state( new_state : PlayerState ) -> void:
 	states.resize( 3 )
 	$Label.text = current_state.name
 	pass
-
 
 
 func update_direction() -> void:
@@ -194,7 +186,6 @@ func update_direction() -> void:
 	pass
 
 
-
 func add_debug_indicator( color : Color = Color.RED ) -> void:
 	var d : Node2D = DEBUG_JUMP_INDICATOR.instantiate()
 	get_tree().root.add_child( d )
@@ -216,7 +207,6 @@ func _on_damage_taken( a : AttackArea ) -> void:
 	hp -= a.damage
 	damage_taken.emit()
 	pass
-
 
 
 func _on_input_hint_changed( prompt_name : String ) -> void:

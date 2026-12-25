@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bfan7ualjms0i"]
+
+[ext_resource type="Script" uid="uid://cced2sotnp1k3" path="res://general/scripts/level_bounds.gd" id="1_7l2bu"]
+[ext_resource type="PackedScene" uid="uid://coi0vcyvfj31x" path="res://general/level_transition/level_transition.tscn" id="1_mdio0"]
+[ext_resource type="PackedScene" uid="uid://cpu56uihpy3rm" path="res://general/player_spawn/player_spawn.tscn" id="2_7l2bu"]
+
+[node name="PuzzleRoom" type="Node2D" unique_id=667790536]
+
+[node name="LevelBounds" type="Node2D" parent="." unique_id=1424028604]
+z_index = 256
+script = ExtResource("1_7l2bu")
+width = 1088
+height = 878
+metadata/_custom_type_script = "uid://cced2sotnp1k3"
+
+[node name="TileMapLayer_Ground" type="TileMapLayer" parent="." unique_id=2021947628]
+
+[node name="TileMapLayer_Decoration" type="TileMapLayer" parent="." unique_id=1636234323]
+
+[node name="TileMapLayer_Hazards" type="TileMapLayer" parent="." unique_id=59073813]
+
+[node name="StaticGeometry" type="StaticBody2D" parent="." unique_id=1380008231]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticGeometry" unique_id=1193547429]
+
+[node name="PuzzleObjects" type="Node2D" parent="." unique_id=407452887]
+
+[node name="PuzzleController" type="Node" parent="PuzzleObjects" unique_id=902706801]
+
+[node name="Mechanisms" type="Node2D" parent="PuzzleObjects" unique_id=1539917015]
+
+[node name="PressurePlates" type="Node2D" parent="PuzzleObjects" unique_id=1162190649]
+
+[node name="MovingPlatforms" type="Node2D" parent="PuzzleObjects" unique_id=1038982662]
+
+[node name="PuzzleClues" type="Node2D" parent="PuzzleObjects" unique_id=1297329796]
+
+[node name="Hazards" type="Node2D" parent="." unique_id=1511613031]
+
+[node name="LevelTransition" parent="." unique_id=1772358041 instance=ExtResource("1_mdio0")]
+position = Vector2(0, 832)
+size = 5
+
+[node name="LevelTransition2" parent="." unique_id=347021848 instance=ExtResource("1_mdio0")]
+position = Vector2(1088, 256)
+size = 4
+location = 1
+
+[node name="PlayerSpawn" parent="." unique_id=427956219 instance=ExtResource("2_7l2bu")]
+position = Vector2(24, 824)

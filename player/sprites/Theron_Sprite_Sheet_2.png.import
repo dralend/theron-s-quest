@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bil8hocg3f3xq"
-path="res://.godot/imported/ukebox-bg.png-7c9d3c6222daa9f3c917eea451958246.ctex"
+uid="uid://bi1rw42bd8w65"
+path="res://.godot/imported/Theron_Sprite_Sheet_2.png-8d9772e557e9799be91efe30d303f6c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/sprites/ukebox-bg.png"
-dest_files=["res://.godot/imported/ukebox-bg.png-7c9d3c6222daa9f3c917eea451958246.ctex"]
+source_file="res://player/sprites/Theron_Sprite_Sheet_2.png"
+dest_files=["res://.godot/imported/Theron_Sprite_Sheet_2.png-8d9772e557e9799be91efe30d303f6c2.ctex"]
 
 [params]
 

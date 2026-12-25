@@ -20,6 +20,10 @@ func enter() -> void:
 	blackboard.can_decide = false
 	on_cooldown = true
 	enemy.velocity.x = move_speed * blackboard.dir
+	if blackboard.target:
+		var dir : float = sign( blackboard.target.global_position.x - enemy.global_position.x )
+		enemy.change_dir( dir )
+		enemy.velocity.x = dir
 	if attack_area:
 		attack_area.flip( blackboard.dir )
 	pass

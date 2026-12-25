@@ -449,23 +449,23 @@ indicator_offset = Vector2(-64, -16)
 
 [node name="MapNode22" parent="Control/PauseScreen/Map" unique_id=1337960529 instance=ExtResource("2_rd7dy")]
 layout_mode = 0
-offset_left = 35.0
-offset_right = 47.0
+offset_left = 74.0
+offset_right = 86.0
 
 [node name="MapNode23" parent="Control/PauseScreen/Map" unique_id=487965194 instance=ExtResource("2_rd7dy")]
 layout_mode = 0
-offset_left = 35.0
-offset_right = 47.0
+offset_left = 61.0
+offset_right = 73.0
 
 [node name="MapNode24" parent="Control/PauseScreen/Map" unique_id=742443430 instance=ExtResource("2_rd7dy")]
 layout_mode = 0
-offset_left = 35.0
-offset_right = 47.0
+offset_left = 22.0
+offset_right = 34.0
 
 [node name="MapNode25" parent="Control/PauseScreen/Map" unique_id=1215050156 instance=ExtResource("2_rd7dy")]
 layout_mode = 0
-offset_left = 35.0
-offset_right = 47.0
+offset_left = 48.0
+offset_right = 60.0
 
 [node name="MapNode26" parent="Control/PauseScreen/Map" unique_id=1655971150 instance=ExtResource("2_rd7dy")]
 modulate = Color(0.45490196, 0.37254903, 0.68235296, 1)
